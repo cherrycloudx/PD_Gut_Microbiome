@@ -44,7 +44,7 @@ __pycache__/
 
 # R
 .Rhistory
-.RData
+*.RData
 .Ruserdata
 .Rproj.user/
 
@@ -96,7 +96,7 @@ data/metadata/test_*.xml
 .DS_Store
 
 # Large reference and source files
-data/reference/*.xlsx
+data/reference/
 references/databases/
 references/romano_2025/*.zip
 
@@ -110,6 +110,11 @@ results/machine_learning/PRJEB27564/experiments/**/*.rds
 data/metadata/PRJNA834801_*.tsv
 results/machine_learning/PRJEB27564/input/
 results/metadata_audit/PRJNA834801/
+results/metabolic_modeling/Hensen_Thiele_2025/Hensen_Thiele_654_sample_cohort.csv
+results/metabolic_modeling/Hensen_Thiele_2025/shadow_price_coverage_QC.csv
+results/metabolic_modeling/Hensen_Thiele_2025/species_analysis/three_species_contribution_data.csv
+results/statistics/PRJNA834801/maaslin2_input/
+results/statistics/PRJNA834801/*/features/
 results/statistics/PRJEB27564/ANCOMBC2_genus/ANCOMBC2_input_*.tsv
 results/statistics/PRJEB27564/beta_diversity/Bray_Curtis_distance_matrix.tsv
 results/statistics/PRJEB27564/beta_diversity/PCoA_coordinates.tsv
